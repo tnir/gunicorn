@@ -1,4 +1,4 @@
-gevent
+gevent==26.9.0
 coverage
 packaging
 pytest>=9.0.3
